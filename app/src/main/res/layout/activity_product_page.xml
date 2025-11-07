@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E4E1E1"
+    tools:context=".ProductPage">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/arrow_forward"
+        android:layout_width="28dp"
+        android:layout_height="40dp"
+        android:background="@color/white"
+        android:layout_marginLeft="44dp"
+        android:src="@drawable/outline_arrow_forward_24"
+        app:layout_constraintBottom_toBottomOf="@+id/Search"
+        app:layout_constraintEnd_toStartOf="@+id/Search"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/Search" />
+
+    <TextView
+        android:id="@+id/Search"
+        android:layout_width="200dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="62dp"
+        android:background="@color/white"
+        android:gravity="center_vertical|start"
+        android:hint="Search product..."
+        android:textColorHint="#999999"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="@+id/cart"
+        app:layout_constraintEnd_toStartOf="@+id/cart"
+        app:layout_constraintTop_toTopOf="@+id/cart" />
+
+    <ImageView
+        android:id="@+id/cart"
+        android:layout_width="50dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="28dp"
+        android:background="#FF9900"
+        android:src="@drawable/__icon__shopping_cart_"
+        app:cornerRadius="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@android:color/white" />
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/photo3"
+        android:layout_width="320dp"
+        android:layout_height="170dp"
+        android:layout_marginTop="108dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ic_photo_3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/RoundedCornersImage" />
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:spacing="8dp"
+        app:layout_constraintEnd_toEndOf="@+id/photo3"
+        app:layout_constraintStart_toStartOf="@+id/photo3"
+        app:layout_constraintTop_toBottomOf="@+id/photo3">
+
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_official_store"
+            android:layout_width="130dp"
+            android:layout_height="35dp"
+            android:backgroundTint="#FF9900"
+            android:text="Official Store"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:cornerRadius="8dp"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_free_delivery"
+            android:layout_width="130dp"
+            android:layout_height="35dp"
+            android:backgroundTint="#213290"
+            android:text="Free Delivery"
+            android:textSize="12sp"
+            app:cornerRadius="8dp"
+            tools:ignore="TouchTargetSizeCheck" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/text2"
+        android:layout_width="320dp"
+        android:layout_height="100dp"
+        android:text="Discusses the factors that make a logo successful by analyzing the research, brainstorming, sketching, and stylistic experiments that led to its development"
+        android:textColor="#5B5959"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout" />
+
+    <TextView
+        android:id="@+id/text3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="120₾ (149)₾"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/text2"
+        app:layout_constraintTop_toBottomOf="@+id/text2" />
+
+    <Button
+        android:id="@+id/OffersButton"
+        android:layout_width="340dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#E49F46"
+        android:text="Offers"
+        android:textAlignment="textStart"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text3" />
+
+
+    <LinearLayout
+        android:id="@+id/optionsContainer"
+        android:layout_width="340dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:background="@android:color/white"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/OffersButton">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="&lt; Various Installment Options"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="&lt; Monthly Installment"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="&lt; Jumia Birthday"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/AddToCartButton"
+        android:layout_width="200dp"
+        android:layout_height="48dp"
+        android:layout_marginLeft="36dp"
+        android:layout_marginTop="35dp"
+        android:backgroundTint="#FF9900"
+        android:text="Add To Cart"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        app:cornerRadius="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/optionsContainer" />
+
+
+    <ImageView
+        android:id="@+id/cart_icon"
+        android:layout_width="68dp"
+        android:layout_height="46dp"
+        android:layout_marginLeft="14dp"
+        android:src="@drawable/__icon__call_"
+        app:layout_constraintStart_toEndOf="@+id/AddToCartButton"
+        app:layout_constraintTop_toTopOf="@+id/AddToCartButton" />
+
+    <ImageView
+        android:id="@+id/home_icon"
+        android:layout_width="68dp"
+        android:layout_height="46dp"
+        android:src="@drawable/__icon__shopping_cart___1_"
+        app:layout_constraintStart_toEndOf="@+id/cart_icon"
+        app:layout_constraintTop_toTopOf="@+id/AddToCartButton" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
